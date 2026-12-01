@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>36.2: Splice Methon</title>
+    </head>
+    <body>
+        
+
+
+        <script>
+
+            //splice method; 
+            var names =["Sadia", "Mim", "Choya"];
+            
+            console.log(names);
+
+
+            //part-1: element add using splice
+            names.splice(2, 0, "Nodi", "Poysa");  //first index number হল আমরা কতো নাম্বার index position এ add করতে চাই এবং second index number হল কয়টা element আমরা remove করতে চাই আর এখানে element remove হবে last থেকে। একটা বিষয় লক্ষণীয় যে আমাদের element যে index number এ add করতে চাই তারপর যদি একটা element থাকে আর যদি আমরা দুইটা element remove করতে চাই তাহলে একটা element remove হবে। 
+            
+            console.log(names);
+
+
+            //part-2:element remove from Array using splice
+            names.splice(1, 2);  //এখানে starting and ending point দিয়ে বোঝানো হয়েছে 1 থেকে 2 number index পর্যন্ত element remove করবে but last element remove করবে না
+
+        </script>
+    </body>
+</html>

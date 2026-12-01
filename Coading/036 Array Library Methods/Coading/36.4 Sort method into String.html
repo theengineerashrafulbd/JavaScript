@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>36.4: Sort Method</title>
+    </head>
+    <body>
+        
+
+
+        <script>
+
+            //part-1: sort method = elements এর first Letter কে A-Z sort করবে বা সাজাবে
+            var names = ["Fatema", "Aklima", "Sadia", "Samia", "Aysha"];
+
+            console.log("Original Array:");
+            console.log(names);
+
+            var sortedNames = names.slice().sort();  //slice use করার জন্য Original Array and Sorted Array separate ভাবে print হয়েছে। আর slice() use না করলে Original Array and Sorted Array এর output হিসেবে sorted Array এর value দেখাত
+
+            console.log("Sorted Array:");
+            console.log(sortedNames);
+
+
+
+            //part-2: reverse - Original Array কে reverse করে
+            var reverseNames = names.slice().reverse();  //Alert: slice() Original Array এর Copy তৈরি করছে। reverse() সেই Copy Array এর Element-গুলো উল্টো করে দিচ্ছে। slice() use না করলে Original Array পরিবর্তন হতো।
+
+            console.log("Reversed Name:");
+            console.log(reverseNames);
+
+        </script>
+    </body>
+</html>

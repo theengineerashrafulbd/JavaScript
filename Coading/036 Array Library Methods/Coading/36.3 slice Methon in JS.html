@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>36.3: Slice Methon</title>
+    </head>
+    <body>
+        
+
+
+        <script>
+
+            //part-1: slice method = Array-এর নির্দিষ্ট কিছু Element কপি করে নতুন Array তৈরি করাই হলো slice() Method-এর কাজ।
+            var names = ["Sadia", "Mim", "Choya", "Sume"];
+            
+            console.log(names);
+
+            //slice: Array এর elements এর প্রথম থেকে element remove করে অর্থাৎ index number এর element remove করে
+            var newArray = names.slice(1);  //চাইলে start and ending index number (1,2) এই ভাবেও দিতে পারি কিন্তু তখন last এর index number এর element remove হবে না splice এর মতো।
+
+            console.log(newArray);
+
+        </script>
+    </body>
+</html>

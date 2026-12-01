@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>36.5: Sort Method Using Numbers</title>
+    </head>
+    <body>
+
+        <script>
+
+            // ==========================================
+            // Part-1: Simple Sort Using Numbers Array
+            // ==========================================
+
+            var numbers = [1, 5, 7, 54, 767, 9, 12, 0, 10, 25, 21];
+
+            console.log("Original Numbers:");
+            console.log(numbers);
+
+            // সাধারণ sort() Method ব্যবহার
+            // এখানে Number-গুলো String হিসেবে Sort হবে।
+            // তাই সঠিক Numerical Ascending Order পাওয়া যাবে না।
+
+            var sortedNumbers = numbers.sort();
+
+            console.log("Simple Sorted Numbers:");
+            console.log(sortedNumbers);
+
+
+            // ==========================================
+            // Part-2: Ascending Order (Small to Large)
+            // ==========================================
+
+            var numbers = [1, 5, 7, 54, 767, 9, 12, 0, 10, 25, 21];
+
+            // slice() Original Array-এর একটি Copy তৈরি করে।
+            // sort() Compare Function ব্যবহার করে Number সাজায়।
+            // a - b ব্যবহার করলে ছোট থেকে বড় সাজানো হয়।
+
+            var ascendingNumbers = numbers.slice().sort(function(a, b) {
+                    return a - b;
+                });
+
+            console.log("Ascending Order:");
+            console.log(ascendingNumbers);
+
+
+            // ==========================================
+            // Part-3: Descending Order (Large to Small)
+            // ==========================================
+
+            // b - a ব্যবহার করলে বড় থেকে ছোট সাজানো হয়।
+
+            var descendingNumbers = numbers.slice().sort(function(a, b) {
+                    return b - a;
+                });
+
+            console.log("Descending Order:");
+            console.log(descendingNumbers);
+
+
+        </script>
+
+    </body>
+</html>

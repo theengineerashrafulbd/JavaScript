@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>34.2: Array</title>
+    </head>
+    <body>
+        
+
+        <script>
+
+            // without Array: অনেকগুলো variables declear করা অনেক কঠিন
+            var name1, name2, name3, name4, name5,              name50;
+            name1 = "Anis";
+            name2 = "Lima";
+            name3 = "Shipa";
+            name4 = "Rinku";
+
+            name50 = "Tikku";
+            //document.write(name2);
+
+
+            // Array - is an object; collection of variables
+            var names = new Array(50);  //Array এর length declear করা আবশ্যক না।
+            names[0] = "Anis";
+            names[1] = "Rima";
+            names[2] = "Lima";
+
+            names[49] = "Ripa";
+
+            document.write(names[2]);  //এভাবে আলাদা করে করে Print করা যায়
+
+            document.write(names);  //সব এক সাথে print করা
+
+            document.write(names.length);  // Array এর size print
+
+            /*
+            // Array এভাবেও direct value input দিয়ে করা যায়
+
+            var names = ["Sume", "Lima", "Molly", "Tiya", "Shifa"];  //Value Int না হলে " " দেওয়ার দরকার নাই
+            */
+
+
+
+            /*
+            //Use Library Function of Array
+            var names = ["Sume", "Lima", "Molly", "Tiya", "Shifa"];
+            names.push("Sokina");  //Value Input করার জন্য push তবে এটা index এর শেষে add hobe
+            document.write(names[5]);
+            */ 
+
+
+
+            /*
+            var names = ["Sume", "Lima", "Molly", "Tiya", "Shifa"];
+            names.pop();   //index এর শেষের value তা সরিয়ে ফেলবে
+            document.write(names);
+            */
+
+
+            /*
+            //Function add: Using Concat
+            var country1 = ["Bnagladesh", "India"];
+            var country2 = ["China", "Nepal"];
+
+            var country = country1.concat(country2);
+
+            document.write(country);
+            */
+
+        </script>
+    </body>
+</html>

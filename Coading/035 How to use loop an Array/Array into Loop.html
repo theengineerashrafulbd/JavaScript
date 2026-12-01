@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>35.1: Array into Loop</title>
+    </head>
+    <body>
+        
+
+
+        <script>
+
+            //একাধিক Array এর value বা variable loop এর মধ্যে ব্যবহার। (Task: 1)
+            var num = [10, 20, 30, 40, 50];
+            var sum = 0;
+
+            for(var i=0; i<5; i++){
+                console.log(num[i]);
+
+                sum = sum + num[i]; 
+            }
+
+            console.log("Sum = " + sum);   //sum এর value print
+
+
+
+            //Array এর value user থেকে input নিয়ে কাজ করা as same task from 1 only user giveb the value. (Task: 2)
+            var num2 = new Array();
+
+            for(var i=0; i<5; i++){
+                num[i] = parseInt(prompt("Enter a number: "));
+            }
+
+            for(var i=0; i<5; i++){
+                console.log(num[i]);
+
+                sum = sum + num[i]; 
+            }
+
+            console.log("Sum = " + sum);   //sum এর value print
+
+        </script>
+    </body>
+</html>

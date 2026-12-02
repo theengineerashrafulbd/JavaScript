@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>38.2: Two dimension Array code of find Highest Score(Sir)</title>
+    </head>
+    <body>
+        
+
+
+        <script>
+
+
+            // 2D Array
+            // Create a function called highestRunScorer
+            // Receive a 2D array called playersInfo
+            // Based on highest score, return the name of the player
+
+
+            function highestRunScorer(playersInfo) {
+
+                var highestScorer = playersInfo[0][0];   // Initial Highest Scorer
+                var highestScore = playersInfo[0][1];   // Initial Highest Score
+
+                for (var x = 1; x < playersInfo.length; x++) {
+
+                    if (highestScore < playersInfo[x][1]) {
+
+                        highestScore = playersInfo[x][1];
+
+                        highestScorer = playersInfo[x][0];
+
+                    }
+
+                }
+
+                return highestScorer;
+
+            }
+
+
+            // 2D Array of Players Information
+            var playersInfo = [
+                ["Ashraful", 95],
+                ["Sadia", 25],
+                ["Oyaziha", 45],
+                ["Samia", 105]
+            ];
+
+
+            // Call the Function
+            var name = highestRunScorer(playersInfo);
+
+            // Display the Result
+            console.log(name);
+
+        </script>
+    </body>
+</html>

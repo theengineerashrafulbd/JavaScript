@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>38.1: Task 9 - Find the Highest Score (Myself)</title>
+    </head>
+    <body>
+
+        <script>
+
+            var names = ["Ashraful", "Sadia", "Oyaziha", "Samia"];
+
+
+            var scores = [85, 92, 78, 95];
+
+
+            function highestScore(scores) {
+
+                var max = scores[0];
+
+
+                for (var i = 1; i < scores.length; i++) {
+
+
+                    if (scores[i] > max) {
+
+                        max = scores[i];
+
+                    }
+
+                }
+
+
+                //Return the Highest Score
+                return max;
+
+            }
+
+
+            //Call the Function
+            var result = highestScore(scores);
+
+
+            //Find the Student Index
+            var index = scores.indexOf(result);
+
+
+            //Display the Result
+            document.write("<h2>Student Result</h2>");
+
+            document.write("Student Name: " + names[index] + "<br>");
+
+            document.write("Highest Score: " + result);
+
+
+        </script>
+
+    </body>
+</html>

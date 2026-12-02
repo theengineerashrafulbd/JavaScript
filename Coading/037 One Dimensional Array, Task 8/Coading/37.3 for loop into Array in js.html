@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Task-8: Highest Score</title>
+    </head>
+    <body>
+
+        <script>
+
+            // Array
+            var scores = [85, 92, 78, 95, 88];
+
+            // Function
+            function highestScore(scores) {
+
+                var highest = scores[0];
+
+                for (var i = 1; i < scores.length; i++) {
+
+                    if (scores[i] > highest) {
+
+                        highest = scores[i];
+
+                    }
+                    else {
+
+                        highest = highest;
+
+                    }
+
+                }
+
+                // Return
+                return highest;
+
+            }
+
+            // Function Call
+            var result = highestScore(scores);
+
+            // Output
+            document.write("Highest Score: " + result);
+
+        </script>
+
+    </body>
+</html>

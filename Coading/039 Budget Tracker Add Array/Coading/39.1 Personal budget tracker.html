@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Personal Budget Tracker</title>
+    </head>
+    <body>
+
+        <script>
+
+            // Personal Budget Tracker Challenge
+            // Phase 7 - Array
+
+            // Step 1: Ask how many expenses the user has
+            var numberOfExpenses = parseInt(
+                prompt("How many expenses do you have?")
+            );
+
+            // Step 2: Create an empty array
+            var expenses = [];
+
+            // Step 3: Take each expense from the user
+            for (var i = 0; i < numberOfExpenses; i++) {
+
+                var expense = parseFloat(
+                    prompt("Enter expense " + (i + 1) + ":")
+                );
+
+                expenses.push(expense);   // Store each expense inside the array
+            }
+
+            // Step 4: Calculate total expenses
+            var totalExpenses = 0;
+
+            for (var i = 0; i < expenses.length; i++) {
+
+                totalExpenses = totalExpenses + expenses[i];
+
+            }
+
+            // Step 5: Display all expenses
+            document.write("<h2>Personal Budget Tracker</h2>");
+
+            document.write("<h3>Expense List:</h3>");
+
+            for (var i = 0; i < expenses.length; i++) {
+
+                document.write(
+                    "Expense " + (i + 1) + ": $" + expenses[i] + "<br>"
+                );
+
+            }
+
+            // Step 6: Display total expenses
+            document.write("<h3>Total Expenses: $" + totalExpenses + "</h3>");
+
+        </script>
+
+    </body>
+</html>
